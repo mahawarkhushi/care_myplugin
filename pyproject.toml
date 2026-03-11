@@ -1,0 +1,48 @@
+[project]
+name = "care_myplugin"
+version = "0.1.0"
+description = "Automatically assigns a practitioner when a patient is registered"
+readme = "README.md"
+authors = [
+  {name = "Khushi Mahawar", email = "mahawarkhushi27@gmail.com"}
+]
+maintainers = [
+  {name = "Khushi Mahawar", email = "mahawarkhushi27@gmail.com"}
+]
+classifiers = [
+    # TODO
+]
+license = {text = "MIT"}
+dependencies = [
+    "django",
+    "celery",
+    "djangorestframework",
+]
+requires-python = ">= 3.10"
+
+[project.optional-dependencies]
+test = [
+    "ruff",  # linting
+]
+
+[project.urls]
+bugs = "https://github.com/mahawarkhushi/care_myplugin/issues"
+changelog = "https://github.com/mahawarkhushi/care_myplugin/blob/master/changelog.md"
+homepage = "https://github.com/mahawarkhushi/care_myplugin"
+
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # Pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+]
+
+[tool.uv]
+package = true
